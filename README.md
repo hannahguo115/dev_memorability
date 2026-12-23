@@ -1,4 +1,4 @@
-# CHILD_MEMORABILITY_PROJECT
+# CHILD_MEMORABILITY_BEHAVIORAL
 
 Data and analysis code for Guo & Bainbridge (2023).
 
